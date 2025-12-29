@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python src/todo.py --help)",
+      "Bash(python src/todo.py add \"Buy groceries\")",
+      "Bash(python src/todo.py add \"Complete project proposal\")",
+      "Bash(python src/todo.py view)",
+      "Bash(python src/todo.py update 1 \"Buy groceries and cook dinner\")",
+      "Bash(python src/todo.py delete 2)",
+      "Bash(python src/todo.py mark 1 complete)",
+      "Bash(python src/todo.py mark 1)",
+      "Bash(bash .specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks)",
+      "Bash(git checkout -b 001-todo-cli-app)",
+      "Skill(sp.specify)",
+      "Bash(git fetch --all --prune)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json \"todo-cli-app\" --number 1 --short-name \"todo-cli\")",
+      "Skill(sp.plan)",
+      "Bash(bash .specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(bash .specify/scripts/bash/update-agent-context.sh claude)",
+      "Skill(sp.tasks)",
+      "Bash(bash .specify/scripts/bash/check-prerequisites.sh --json)",
+      "Skill(sp.implement)",
+      "Bash(cat specs/001-todo-cli/checklists/requirements.md)",
+      "Bash(git rev-parse --git-dir)",
+      "Bash(python src/todo.py add \"Test task for validation\")",
+      "Bash(python src/todo.py mark 3 complete)",
+      "Bash(python -m pytest tests/test_todo.py -v)",
+      "Bash(python -m unittest tests/test_todo.py -v)",
+      "Bash(python src/todo.py add \"Walk the dog\")",
+      "Bash(python src/todo.py update 4 \"Buy groceries and cook dinner\")",
+      "Bash(python src/todo.py mark 5 complete)",
+      "Bash(python src/todo.py delete 1)"
+    ]
+  }
+}
